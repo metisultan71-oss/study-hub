@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Hub</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+
+<!--HEADER-->
+ <header>
+    <h1>Student Study Hub</h1>
+    <p>Plan your day.Focus on your goals.</p>
+ </header> 
+ <!--NAVIGATION SECTION-->
+ <nav>
+    <ul>
+       <li><a href="#home">Home</a></li>
+       <li><a href="#schedule">My Schedule</a></li>
+       <li><a href="#goals">My Goals</a></li>
+       <li><a href="#about">About</a></li>
+    </ul>
+</nav>  
+<!--MAIN CONTENT-->
+<main>
+    <section>
+        <h2>Welcome, Student!</h2>
+        <P>
+            Every small steps brings you closer to your dreams 
+        </P>
+        <h3>Today's Reminder</h3>
+        <p>
+            stay consistent. Your efforts matter!
+        </p>
+    </section>
+<!--Study Schedule Section-->
+    <section id="schedule">
+        <h2>My Study Schedule</h2>
+      <div class="schedulclass=e-container">
+        <div class="study-card">
+            <h3>Morning</h3>
+            <p>Mathematics</p>
+        </div>
+        <div class="study-card">
+            <h3>Afternoon</h3>
+            <p>Programming</p>
+            <p>2:00-4:00</p>
+        </div>
+        <div class="study-card">
+            <h3>Evening</h3>
+            <p>English</p>
+            <p>6:00-7:00</p>
+        </div>
+      </div>
+    </section>
+<!--Learning Goals Section-->
+    <section id="goals">
+        <h2>My learning goals</h2>
+    <div class="goals-container">
+        <div class="goal">
+            <h3>HTML & CSS</h3>
+            <p>buld beutiful website</p>
+        </div>
+        <div class="goal">
+            <h3>Programming</h3>
+            <p>Improve my codingskills</p>
+        </div>
+        <div class="goal">
+            <h3>Consistency</h3>
+            <p>Study a little every day</p>
+        </div>
+    </div>    
+    </section> 
+<!--Student Information Form--> 
+    <section id="about">
+        <h2>Join Our Study Community</h2>
+        <p>Tell a little about your learning journey.</p>
+        <form>
+            <label for="student-name">Your Name:</label>
+            <input
+              type="text"
+              id="student-name"
+              placeholder="Enter your name"
+              required
+            >
+            <label for="student-email">Your Email:</label>
+            <input
+               type="email"
+               id="student-email"
+               placeholder="Enter your email"
+               required
+            >
+            <label for="study-goal">Your Study Goal:</label>
+            <textarea 
+              id="study-goal"
+              placeholder="What do you want to achieve"
+              rows="4"
+              ></textarea>
+              <button type="submit">Submit</button>   
+        </form>
+    </section>
+<!--FOOTER-->
+    <foooter>
+   <p>&copy;2026 Student Study Hub</P>
+    <p>Keep learning.Keep growing.</p>
+</footer>
+</main>
+</body>
+</html>
